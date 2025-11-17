@@ -75,7 +75,7 @@ REST APIs · JSON · ETL Pipelines · Automation · Unit Testing
 ---
 
 ## 📊 GitHub Stats  
-![Rhea's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RheaJohnKandathil&show_icons=true&theme=radical)
+![Rhea's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rheajohn2112&show_icons=true&theme=radical)
 
 ---
 
